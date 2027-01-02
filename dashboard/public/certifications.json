@@ -2,13 +2,19 @@
   "schemaVersion": 1,
   "lastUpdated": "2027-01-02T03:11:55Z",
   "sources": [
+    "AWS Certification",
     "Anthropic Partner Academy",
     "Claude Academy",
     "Cursor Learn",
+    "Databricks Certification",
+    "GitLab University",
     "Google Cloud Certification",
+    "Hugging Face Learn",
     "Microsoft Learn",
     "NVIDIA Certification",
+    "Nebius Certification",
     "OpenAI Academy",
+    "Oracle MyLearn",
     "SAP Learning",
     "Vercel Academy"
   ],
@@ -37,6 +43,27 @@
     },
     "SAP": {
       "icon": "https://learning.sap.com/favicon.ico"
+    },
+    "AWS": {
+      "icon": "https://aws.amazon.com/favicon.ico"
+    },
+    "Microsoft": {
+      "icon": "https://www.microsoft.com/favicon.ico"
+    },
+    "Databricks": {
+      "icon": "https://www.databricks.com/en-website-assets/favicon-32x32.png"
+    },
+    "Oracle": {
+      "icon": "https://www.oracle.com/favicon.ico"
+    },
+    "Nebius": {
+      "icon": "https://nebius.com/favicon.ico"
+    },
+    "GitLab": {
+      "icon": "https://about.gitlab.com/favicon.ico"
+    },
+    "Hugging Face": {
+      "icon": "https://huggingface.co/favicon.ico"
     }
   },
   "items": [
@@ -278,6 +305,279 @@
       "source": "manual",
       "addedAt": "2026-11-26",
       "verifiedAt": "2026-11-26"
+    },
+    {
+      "id": "aws-generative-ai-developer-professional",
+      "kind": "certification",
+      "title": "AWS Certified Generative AI Developer - Professional",
+      "provider": "AWS",
+      "platform": "AWS Certification",
+      "categories": [
+        "AI & Agents",
+        "Cloud & Infrastructure"
+      ],
+      "role": "Developer",
+      "level": "Advanced",
+      "description": "Validates advanced skills in building and deploying production-ready generative AI solutions with AWS services such as Amazon Bedrock. Aimed at developers with 2 or more years of cloud experience.",
+      "url": "https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+      "examGuideUrl": "https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html",
+      "price": {
+        "amount": 300,
+        "currency": "USD"
+      },
+      "format": "Exam, 75 questions, 180 min",
+      "eligibility": "public",
+      "topics": [
+        "AIP-C01",
+        "Amazon Bedrock",
+        "Generative AI applications",
+        "Production deployment"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "microsoft-azure-ai-apps-and-agents-developer",
+      "kind": "certification",
+      "title": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+      "provider": "Microsoft",
+      "platform": "Microsoft Learn",
+      "categories": [
+        "AI & Agents",
+        "Cloud & Infrastructure"
+      ],
+      "role": "Developer",
+      "level": "Intermediate",
+      "description": "Validates that you can design, develop and deploy Azure AI solutions and agents using Python and Microsoft Foundry.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+      "format": "Proctored exam, 100 min",
+      "credential": "Microsoft certification, renewed with a free online assessment",
+      "eligibility": "public",
+      "topics": [
+        "Microsoft Foundry",
+        "Agents",
+        "Python"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "microsoft-ai-agent-builder",
+      "kind": "certification",
+      "title": "Microsoft Certified: AI Agent Builder Associate",
+      "provider": "Microsoft",
+      "platform": "Microsoft Learn",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Intermediate",
+      "description": "Validates that you can build, extend and integrate custom AI agents for enterprise solutions with Microsoft Copilot Studio and Power Platform.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/ai-agent-builder-associate/",
+      "format": "Proctored exam, 120 min",
+      "credential": "Microsoft certification, renewed with a free online assessment",
+      "eligibility": "public",
+      "topics": [
+        "Microsoft Copilot Studio",
+        "Power Platform",
+        "MCP"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "microsoft-multi-agent-ai-solutions-expert",
+      "kind": "certification",
+      "title": "Microsoft Certified: Multi-Agent AI Solutions Expert",
+      "provider": "Microsoft",
+      "platform": "Microsoft Learn",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Advanced",
+      "description": "Validates that you can design, build and optimize scalable, production-ready multi-agent AI solutions and workflows. Requires exam AI-500.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/multi-agent-ai-solutions-expert/",
+      "examGuideUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/",
+      "format": "Exam AI-500",
+      "eligibility": "public",
+      "topics": [
+        "AI-500",
+        "Multi-agent systems",
+        "Microsoft Foundry",
+        "Python"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "databricks-generative-ai-engineer-associate",
+      "kind": "certification",
+      "title": "Databricks Certified Generative AI Engineer Associate",
+      "provider": "Databricks",
+      "platform": "Databricks Certification",
+      "categories": [
+        "AI & Agents",
+        "Data & Analytics"
+      ],
+      "role": "Developer",
+      "level": "Intermediate",
+      "description": "Covers building generative AI solutions on Databricks, including RAG applications and LLM chains. 6 or more months of hands-on experience recommended.",
+      "url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+      "price": {
+        "amount": 200,
+        "currency": "USD"
+      },
+      "format": "Proctored exam, 45 questions, 90 min",
+      "eligibility": "public",
+      "topics": [
+        "RAG applications",
+        "LLM chains",
+        "Databricks"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "oracle-agentic-ai-foundations-associate",
+      "kind": "certification",
+      "title": "Oracle Agentic AI Foundations Associate",
+      "provider": "Oracle",
+      "platform": "Oracle MyLearn",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Entry",
+      "description": "Learning path and free certification exam on the fundamentals of agentic AI: agent concepts, LangChain and OpenAI agents, MCP and OCI Enterprise AI.",
+      "url": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-agentic-ai-foundations-associate/163239",
+      "price": null,
+      "format": "Online exam, 60 min",
+      "eligibility": "public",
+      "topics": [
+        "Agent fundamentals",
+        "LangChain",
+        "MCP",
+        "OCI Enterprise AI"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "nebius-agentic-ai-builder",
+      "kind": "certification",
+      "title": "Nebius Certified Agentic AI Builder",
+      "provider": "Nebius",
+      "platform": "Nebius Certification",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Intermediate",
+      "description": "For software engineers who build agents and AI applications with Nebius Token Factory and Tavily agentic search. The exam costs USD 1 during the early-bird period.",
+      "url": "https://nebius.com/certification/agentic-ai",
+      "price": {
+        "amount": 100,
+        "currency": "USD"
+      },
+      "format": "Remote proctored exam, 20-30 questions, 60 min",
+      "credential": "Digital badge and certificate",
+      "eligibility": "public",
+      "topics": [
+        "Agentic workflows",
+        "Token Factory",
+        "Tavily search"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "gitlab-duo-agent-platform-associate",
+      "kind": "certification",
+      "title": "GitLab Certified Duo Agent Platform Associate",
+      "provider": "GitLab",
+      "platform": "GitLab University",
+      "categories": [
+        "AI & Agents",
+        "DevOps & CI/CD"
+      ],
+      "role": "Developer",
+      "level": "Entry",
+      "description": "Validates that you can use and configure GitLab Duo Agent Platform in real workflows: agentic chat, MCP, custom agents and flows, and AI-assisted code creation and security.",
+      "url": "https://university.gitlab.com/courses/certified-duo-agent-platform-associate",
+      "price": {
+        "amount": 150,
+        "currency": "USD"
+      },
+      "format": "Online exam, 50 questions, 75 min",
+      "eligibility": "public",
+      "topics": [
+        "GitLab Duo Agent Platform",
+        "Custom agents and flows",
+        "MCP"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "hugging-face-mcp-course",
+      "kind": "course",
+      "title": "Model Context Protocol (MCP) Course",
+      "provider": "Hugging Face",
+      "platform": "Hugging Face Learn",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Intermediate",
+      "description": "Free course built with Anthropic on understanding, using and building applications with the Model Context Protocol.",
+      "url": "https://huggingface.co/learn/mcp-course/en/unit0/introduction",
+      "price": null,
+      "format": "Self-paced, 3-4 hours per week",
+      "credential": "Free certificate",
+      "eligibility": "public",
+      "topics": [
+        "MCP",
+        "MCP servers",
+        "MCP clients"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
+    },
+    {
+      "id": "hugging-face-ai-agents-course",
+      "kind": "course",
+      "title": "AI Agents Course",
+      "provider": "Hugging Face",
+      "platform": "Hugging Face Learn",
+      "categories": [
+        "AI & Agents"
+      ],
+      "role": "Developer",
+      "level": "Entry",
+      "description": "Free course that goes from beginner to expert in understanding, using and building AI agents.",
+      "url": "https://huggingface.co/learn/agents-course/en/unit0/introduction",
+      "price": null,
+      "format": "Self-paced, 3-4 hours per week",
+      "credential": "Free certificate",
+      "eligibility": "public",
+      "topics": [
+        "AI agents",
+        "Python",
+        "Agent frameworks"
+      ],
+      "source": "manual",
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02"
     },
     {
       "provider": "Cursor",
